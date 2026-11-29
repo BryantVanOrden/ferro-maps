@@ -7,7 +7,7 @@ Prebuilt offline map packs (`.fgmap`) for the Ferro Glass app: offline routing (
 - Combined packs route across state lines; single-state packs refuse trips that leave their area rather than detour.
 - Catalog: https://raw.githubusercontent.com/BryantVanOrden/ferro-maps/main/catalog.json
 
-## Packs (21, 4.84 GB total, release `osm-2026-11-28`)
+## Packs (24, 7.59 GB total, release `osm-2026-11-28`)
 
 | Pack | Area | Size | OSM data date | SHA-256 |
 |---|---|---|---|---|
@@ -31,7 +31,10 @@ Prebuilt offline map packs (`.fgmap`) for the Ferro Glass app: offline routing (
 | [Utah](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/utah.fgmap) | UT | 157 MB | 2026-11-27 | `cc70d75ab202` |
 | [Wyoming](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/wyoming.fgmap) | WY | 55 MB | 2026-11-27 | `d4f5af5c2491` |
 | [Arizona + Utah](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/arizona-utah.fgmap) |  | 417 MB | 2026-11-27 | `0a1cee022962` |
+| [Gulf Coast (LA, MS, AL, FL)](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/gulf-coast.fgmap) | LA, MS, AL, FL | 898 MB | 2026-11-27 | `07e41a695aad` |
 | [Rockies (CO, WY, ID)](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/rockies.fgmap) | CO, WY, ID | 430 MB | 2026-11-27 | `31a4444bf51b` |
+| [South Central (TX, OK, AR, LA)](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/south-central.fgmap) | TX, OK, AR, LA | 1163 MB | 2026-11-27 | `b60834f24b4f` |
+| [Southeast (GA, AL, TN, MS)](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/southeast.fgmap) | GA, AL, TN, MS | 694 MB | 2026-11-27 | `8f2fe7ffb466` |
 
 ## License and attribution
 Map data (c) OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0: https://www.openstreetmap.org/copyright. The packs are a derived database and are distributed under the ODbL.

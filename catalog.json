@@ -321,6 +321,22 @@
    ]
   },
   {
+   "id": "gulf-coast",
+   "title": "Gulf Coast (LA, MS, AL, FL)",
+   "state": "LA, MS, AL, FL",
+   "built": "2026-11-27",
+   "size": 898237594,
+   "sha256": "07e41a695aad69697687e4814ad0a5922ff919c36586c2115356dff94545c1d7",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/gulf-coast.fgmap",
+   "blurb": "Offline driving, walking and search across Gulf Coast (LA, MS, AL, FL), routes cross state lines (898 MB).",
+   "bbox": [
+    -94.2691,
+    24.5213,
+    -80.031,
+    35.1699
+   ]
+  },
+  {
    "id": "rockies",
    "title": "Rockies (CO, WY, ID)",
    "state": "CO, WY, ID",
@@ -334,6 +350,38 @@
     36.8083,
     -101.6969,
     49.0818
+   ]
+  },
+  {
+   "id": "south-central",
+   "title": "South Central (TX, OK, AR, LA)",
+   "state": "TX, OK, AR, LA",
+   "built": "2026-11-27",
+   "size": 1163465735,
+   "sha256": "b60834f24b4f1a812d680be4d81ded662ea5c5142c59ceb3f764c0d5e6f0dea0",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/south-central.fgmap",
+   "blurb": "Offline driving, walking and search across South Central (TX, OK, AR, LA), routes cross state lines (1.16 GB).",
+   "bbox": [
+    -106.6845,
+    25.7108,
+    -89.1675,
+    37.2901
+   ]
+  },
+  {
+   "id": "southeast",
+   "title": "Southeast (GA, AL, TN, MS)",
+   "state": "GA, AL, TN, MS",
+   "built": "2026-11-27",
+   "size": 694076748,
+   "sha256": "8f2fe7ffb466d19eb3c01fd01f1021d2d3b2172ba743fd480ed35f362d4e540b",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/southeast.fgmap",
+   "blurb": "Offline driving, walking and search across Southeast (GA, AL, TN, MS), routes cross state lines (694 MB).",
+   "bbox": [
+    -91.6344,
+    30.2029,
+    -80.8404,
+    36.8179
    ]
   }
  ]
