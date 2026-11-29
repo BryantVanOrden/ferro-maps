@@ -17,6 +17,22 @@
    ]
   },
   {
+   "id": "arkansas",
+   "title": "Arkansas",
+   "state": "AR",
+   "built": "2026-11-27",
+   "size": 112114536,
+   "sha256": "23feb35c5bb1ace97d768dd1eec580026b0a40506820cb04b5533db79cf4c9bc",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/arkansas.fgmap",
+   "blurb": "Offline driving, walking and search for Arkansas (112 MB).",
+   "bbox": [
+    -94.7662,
+    32.8742,
+    -89.6372,
+    36.6389
+   ]
+  },
+  {
    "id": "colorado",
    "title": "Colorado",
    "state": "CO",
@@ -33,6 +49,118 @@
    ]
   },
   {
+   "id": "idaho",
+   "title": "Idaho",
+   "state": "ID",
+   "built": "2026-11-27",
+   "size": 114651704,
+   "sha256": "95026f3fe3932b92a03f7497b71d4672b6c52034ec8c7dbbc3b9bfef2e0f7c66",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/idaho.fgmap",
+   "blurb": "Offline driving, walking and search for Idaho (115 MB).",
+   "bbox": [
+    -117.2771,
+    41.8154,
+    -110.8642,
+    49.0818
+   ]
+  },
+  {
+   "id": "kansas",
+   "title": "Kansas",
+   "state": "KS",
+   "built": "2026-11-27",
+   "size": 144731055,
+   "sha256": "942b4bc928cdd963ab87d79d78d556363b1fed613b11f519443f5cbef554c16b",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/kansas.fgmap",
+   "blurb": "Offline driving, walking and search for Kansas (145 MB).",
+   "bbox": [
+    -103.0112,
+    36.7171,
+    -94.3683,
+    40.2628
+   ]
+  },
+  {
+   "id": "mississippi",
+   "title": "Mississippi",
+   "state": "MS",
+   "built": "2026-11-27",
+   "size": 85854164,
+   "sha256": "c21bc88ada7f864f7a3821319319f9108df118d898e02c01e4240d042a4c8816",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/mississippi.fgmap",
+   "blurb": "Offline driving, walking and search for Mississippi (86 MB).",
+   "bbox": [
+    -91.6344,
+    30.2029,
+    -88.0839,
+    35.0529
+   ]
+  },
+  {
+   "id": "nebraska",
+   "title": "Nebraska",
+   "state": "NE",
+   "built": "2026-11-27",
+   "size": 91577046,
+   "sha256": "f739f7c7cb686b1c7ad25fa454f6fc5d192db88a5acd745dc0afb47c3f0ae987",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/nebraska.fgmap",
+   "blurb": "Offline driving, walking and search for Nebraska (92 MB).",
+   "bbox": [
+    -104.2655,
+    39.6537,
+    -95.3106,
+    43.3011
+   ]
+  },
+  {
+   "id": "nevada",
+   "title": "Nevada",
+   "state": "NV",
+   "built": "2026-11-27",
+   "size": 106565557,
+   "sha256": "405a0576f44cadc25ff9080a0356b765eb3e370cfbeea58cb88fac2e67521021",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/nevada.fgmap",
+   "blurb": "Offline driving, walking and search for Nevada (107 MB).",
+   "bbox": [
+    -120.2504,
+    34.9296,
+    -113.8897,
+    42.2644
+   ]
+  },
+  {
+   "id": "new-mexico",
+   "title": "New Mexico",
+   "state": "NM",
+   "built": "2026-11-27",
+   "size": 104472548,
+   "sha256": "183465bc9fa6ead32f71a7092e8e892679ba8b64eb73e49f973d75b725fbc5f3",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/new-mexico.fgmap",
+   "blurb": "Offline driving, walking and search for New Mexico (104 MB).",
+   "bbox": [
+    -109.3533,
+    31.2613,
+    -102.6722,
+    37.1852
+   ]
+  },
+  {
+   "id": "oklahoma",
+   "title": "Oklahoma",
+   "state": "OK",
+   "built": "2026-11-27",
+   "size": 143265873,
+   "sha256": "81bb6dded2a789a8fb92ff2ca463cab84b7c50b6094eddfbeb70568de49a94b2",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/oklahoma.fgmap",
+   "blurb": "Offline driving, walking and search for Oklahoma (143 MB).",
+   "bbox": [
+    -103.5666,
+    33.6105,
+    -94.2012,
+    37.2901
+   ]
+  },
+  {
    "id": "utah",
    "title": "Utah",
    "state": "UT",
@@ -46,6 +174,22 @@
     36.7379,
     -108.7521,
     42.1452
+   ]
+  },
+  {
+   "id": "wyoming",
+   "title": "Wyoming",
+   "state": "WY",
+   "built": "2026-11-27",
+   "size": 54925588,
+   "sha256": "d4f5af5c24915909a98f6cb0d278514f9c2b33fa36505eedcfcda7930435141f",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/wyoming.fgmap",
+   "blurb": "Offline driving, walking and search for Wyoming (55 MB).",
+   "bbox": [
+    -111.1967,
+    40.5936,
+    -103.8411,
+    45.1151
    ]
   },
   {
