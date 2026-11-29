@@ -1,0 +1,68 @@
+{
+ "regions": [
+  {
+   "id": "arizona",
+   "title": "Arizona",
+   "state": "AZ",
+   "built": "2026-11-27",
+   "size": 257050723,
+   "sha256": "ec8eb1f6f1389fbdd824a38522d00977a5cbefc0662d0f92a20f57273f6b8ad7",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/arizona.fgmap",
+   "blurb": "Offline driving, walking and search for Arizona (257 MB).",
+   "bbox": [
+    -114.8436,
+    31.2398,
+    -108.729,
+    37.1174
+   ]
+  },
+  {
+   "id": "colorado",
+   "title": "Colorado",
+   "state": "CO",
+   "built": "2026-11-27",
+   "size": 256743781,
+   "sha256": "e5c20dec4040ad911c307243e3889d73315dacc423c15fd73531e793057a1a8e",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/colorado.fgmap",
+   "blurb": "Offline driving, walking and search for Colorado (257 MB).",
+   "bbox": [
+    -109.3305,
+    36.8083,
+    -101.6969,
+    41.4899
+   ]
+  },
+  {
+   "id": "utah",
+   "title": "Utah",
+   "state": "UT",
+   "built": "2026-11-27",
+   "size": 156697266,
+   "sha256": "cc70d75ab202f969cda3a3e2a0766401c40c96da943f0cc37f6944b8a6eb95e5",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/utah.fgmap",
+   "blurb": "Offline driving, walking and search for Utah (157 MB).",
+   "bbox": [
+    -114.2253,
+    36.7379,
+    -108.7521,
+    42.1452
+   ]
+  },
+  {
+   "id": "arizona-utah",
+   "title": "Arizona + Utah",
+   "state": "",
+   "built": "2026-11-27",
+   "size": 417385744,
+   "sha256": "0a1cee02296201c7c61e56b0b623fccd01ae2041b679eb6cc0ae74ef8328adb7",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/arizona-utah.fgmap",
+   "blurb": "Offline driving, walking and search across Arizona + Utah, routes cross state lines (417 MB).",
+   "bbox": [
+    -114.8436,
+    31.2398,
+    -108.729,
+    42.1452
+   ]
+  }
+ ]
+}
