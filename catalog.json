@@ -1,6 +1,22 @@
 {
  "regions": [
   {
+   "id": "alabama",
+   "title": "Alabama",
+   "state": "AL",
+   "built": "2026-11-27",
+   "size": 145293500,
+   "sha256": "28b23471d2f6a69c820f5653502cb16af8f630f481c289516161e032e19e2f76",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/alabama.fgmap",
+   "blurb": "Offline driving, walking and search for Alabama (145 MB).",
+   "bbox": [
+    -88.679,
+    30.226,
+    -84.8812,
+    35.1699
+   ]
+  },
+  {
    "id": "arizona",
    "title": "Arizona",
    "state": "AZ",
@@ -33,6 +49,22 @@
    ]
   },
   {
+   "id": "california",
+   "title": "California",
+   "state": "CA",
+   "built": "2026-11-27",
+   "size": 862721899,
+   "sha256": "9e72a6cbb523bab5432adde0f7ab854b71e00222aeb2910b2e27b64a8dc4f266",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/california.fgmap",
+   "blurb": "Offline driving, walking and search for California (863 MB).",
+   "bbox": [
+    -124.4064,
+    32.4952,
+    -114.1255,
+    42.1938
+   ]
+  },
+  {
    "id": "colorado",
    "title": "Colorado",
    "state": "CO",
@@ -46,6 +78,38 @@
     36.8083,
     -101.6969,
     41.4899
+   ]
+  },
+  {
+   "id": "florida",
+   "title": "Florida",
+   "state": "FL",
+   "built": "2026-11-27",
+   "size": 548132578,
+   "sha256": "060b5e36cf56ab4baef02dcbd8e24f242a292db2c913fdbe9d84cf1a102f3706",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/florida.fgmap",
+   "blurb": "Offline driving, walking and search for Florida (548 MB).",
+   "bbox": [
+    -87.7528,
+    24.5213,
+    -80.031,
+    31.1768
+   ]
+  },
+  {
+   "id": "georgia",
+   "title": "Georgia",
+   "state": "GA",
+   "built": "2026-11-27",
+   "size": 273260410,
+   "sha256": "b84601d5055c86107785312ad3261726de7976ee9f92bcfc41a12d0c5d1520cb",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/georgia.fgmap",
+   "blurb": "Offline driving, walking and search for Georgia (273 MB).",
+   "bbox": [
+    -85.8227,
+    30.3516,
+    -80.8404,
+    35.0546
    ]
   },
   {
@@ -254,6 +318,22 @@
     31.2398,
     -108.729,
     42.1452
+   ]
+  },
+  {
+   "id": "rockies",
+   "title": "Rockies (CO, WY, ID)",
+   "state": "CO, WY, ID",
+   "built": "2026-11-27",
+   "size": 429760970,
+   "sha256": "31a4444bf51bb283c518ec2c679f5bcb5b0d87e39dbb597c3c5c032031da2687",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/rockies.fgmap",
+   "blurb": "Offline driving, walking and search across Rockies (CO, WY, ID), routes cross state lines (430 MB).",
+   "bbox": [
+    -117.2771,
+    36.8083,
+    -101.6969,
+    49.0818
    ]
   }
  ]
