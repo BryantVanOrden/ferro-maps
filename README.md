@@ -7,7 +7,7 @@ Prebuilt offline map packs (`.fgmap`) for the Ferro Glass app: offline routing (
 - Combined packs route across state lines; single-state packs refuse trips that leave their area rather than detour.
 - Catalog: https://raw.githubusercontent.com/BryantVanOrden/ferro-maps/main/catalog.json
 
-## Packs (24, 7.59 GB total, release `osm-2026-11-28`)
+## Packs (27, 9.98 GB total, release `osm-2026-11-28`)
 
 | Pack | Area | Size | OSM data date | SHA-256 |
 |---|---|---|---|---|
@@ -28,10 +28,13 @@ Prebuilt offline map packs (`.fgmap`) for the Ferro Glass app: offline routing (
 | [New Mexico](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/new-mexico.fgmap) | NM | 104 MB | 2026-11-27 | `183465bc9fa6` |
 | [Oklahoma](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/oklahoma.fgmap) | OK | 143 MB | 2026-11-27 | `81bb6dded2a7` |
 | [Tennessee](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/tennessee.fgmap) | TN | 181 MB | 2026-11-27 | `9cfa67f56910` |
+| [Texas](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/texas.fgmap) | TX | 787 MB | 2026-11-27 | `139eac63acaa` |
 | [Utah](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/utah.fgmap) | UT | 157 MB | 2026-11-27 | `cc70d75ab202` |
 | [Wyoming](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/wyoming.fgmap) | WY | 55 MB | 2026-11-27 | `d4f5af5c2491` |
 | [Arizona + Utah](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/arizona-utah.fgmap) |  | 417 MB | 2026-11-27 | `0a1cee022962` |
 | [Gulf Coast (LA, MS, AL, FL)](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/gulf-coast.fgmap) | LA, MS, AL, FL | 898 MB | 2026-11-27 | `07e41a695aad` |
+| [Nevada + California](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/nevada-california.fgmap) | NV, CA | 973 MB | 2026-11-27 | `fce42ae9d0a3` |
+| [Plains (NE, KS, MO, OK)](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/plains.fgmap) | NE, KS, MO, OK | 628 MB | 2026-11-27 | `f636eef8f6b0` |
 | [Rockies (CO, WY, ID)](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/rockies.fgmap) | CO, WY, ID | 430 MB | 2026-11-27 | `31a4444bf51b` |
 | [South Central (TX, OK, AR, LA)](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/south-central.fgmap) | TX, OK, AR, LA | 1163 MB | 2026-11-27 | `b60834f24b4f` |
 | [Southeast (GA, AL, TN, MS)](https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/southeast.fgmap) | GA, AL, TN, MS | 694 MB | 2026-11-27 | `8f2fe7ffb466` |

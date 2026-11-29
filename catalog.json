@@ -273,6 +273,22 @@
    ]
   },
   {
+   "id": "texas",
+   "title": "Texas",
+   "state": "TX",
+   "built": "2026-11-27",
+   "size": 787313818,
+   "sha256": "139eac63acaaa377df60239ec5cc2266528e398c1cf92b8fc3ea29cdf1568e4a",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/texas.fgmap",
+   "blurb": "Offline driving, walking and search for Texas (787 MB).",
+   "bbox": [
+    -106.6845,
+    25.7108,
+    -93.3909,
+    36.6889
+   ]
+  },
+  {
    "id": "utah",
    "title": "Utah",
    "state": "UT",
@@ -334,6 +350,38 @@
     24.5213,
     -80.031,
     35.1699
+   ]
+  },
+  {
+   "id": "nevada-california",
+   "title": "Nevada + California",
+   "state": "NV, CA",
+   "built": "2026-11-27",
+   "size": 973038937,
+   "sha256": "fce42ae9d0a3dfe05f2f7d8151f5712527591a3fa57cb6dc3462b3854415e386",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/nevada-california.fgmap",
+   "blurb": "Offline driving, walking and search across Nevada + California, routes cross state lines (973 MB).",
+   "bbox": [
+    -124.4064,
+    32.4952,
+    -113.8897,
+    42.2644
+   ]
+  },
+  {
+   "id": "plains",
+   "title": "Plains (NE, KS, MO, OK)",
+   "state": "NE, KS, MO, OK",
+   "built": "2026-11-27",
+   "size": 628166606,
+   "sha256": "f636eef8f6b08ece241049ac08b462f85957dcf9d53fc7a9d427619f1f7268af",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/plains.fgmap",
+   "blurb": "Offline driving, walking and search across Plains (NE, KS, MO, OK), routes cross state lines (628 MB).",
+   "bbox": [
+    -104.2655,
+    33.6105,
+    -89.0866,
+    43.3011
    ]
   },
   {
