@@ -81,6 +81,22 @@
    ]
   },
   {
+   "id": "louisiana",
+   "title": "Louisiana",
+   "state": "LA",
+   "built": "2026-11-27",
+   "size": 110348494,
+   "sha256": "9a3d246a65ab84f6c27ee55f146368463105cda5a9d7fbcca6e7a6f19e7d6702",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/louisiana.fgmap",
+   "blurb": "Offline driving, walking and search for Louisiana (110 MB).",
+   "bbox": [
+    -94.2691,
+    29.0151,
+    -89.1675,
+    33.1375
+   ]
+  },
+  {
    "id": "mississippi",
    "title": "Mississippi",
    "state": "MS",
@@ -94,6 +110,22 @@
     30.2029,
     -88.0839,
     35.0529
+   ]
+  },
+  {
+   "id": "missouri",
+   "title": "Missouri",
+   "state": "MO",
+   "built": "2026-11-27",
+   "size": 238802399,
+   "sha256": "85971580863497a87e91d3630dc30c77e857dedf9cd907d4ce5806236b250665",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/missouri.fgmap",
+   "blurb": "Offline driving, walking and search for Missouri (239 MB).",
+   "bbox": [
+    -95.7773,
+    35.9026,
+    -89.0866,
+    40.7559
    ]
   },
   {
@@ -158,6 +190,22 @@
     33.6105,
     -94.2012,
     37.2901
+   ]
+  },
+  {
+   "id": "tennessee",
+   "title": "Tennessee",
+   "state": "TN",
+   "built": "2026-11-27",
+   "size": 181055695,
+   "sha256": "9cfa67f5691010c09e5ee4a0545f9515c608da151cff2b29a8382aa04b93fff6",
+   "url": "https://github.com/BryantVanOrden/ferro-maps/releases/download/osm-2026-11-28/tennessee.fgmap",
+   "blurb": "Offline driving, walking and search for Tennessee (181 MB).",
+   "bbox": [
+    -90.3194,
+    34.6955,
+    -81.6136,
+    36.8179
    ]
   },
   {
